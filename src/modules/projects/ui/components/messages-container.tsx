@@ -3,7 +3,7 @@ import { useTRPC } from "@/trpc/client"
 import { MessageCard } from "./message-card";
 import { MessageForm } from "./message-form";
 import { useEffect, useRef } from "react";
-import { Fragment } from "@/generated/prisma/client";
+import { Fragment } from "@prisma/client";
 import { MessageLoading } from "./message-loading";
 
 interface Props {

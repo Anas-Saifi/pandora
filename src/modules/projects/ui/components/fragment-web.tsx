@@ -1,4 +1,4 @@
-import { Fragment } from "@/generated/prisma/client";
+import { Fragment } from "@prisma/client";
 import { useState } from "react";
 import { ExternalLinkIcon, RefreshCcwIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
