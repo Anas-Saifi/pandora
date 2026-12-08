@@ -25,7 +25,7 @@ export const ProjectView = ({ projectId }: Props) => {
     const [tabState, setTabState] = useState<"preview" | "code">("preview");
     return (
         <div className = "h-screen">
-            <ResizablePanelGroup orientation = "horizontal">
+            <ResizablePanelGroup direction = "horizontal">
                 <ResizablePanel defaultSize={35} minSize={20}
                 className="flex flex-col min-h-0">
                     <Suspense fallback = {<p>Loading..</p>}>
